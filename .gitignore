@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# DuckDB database — too large for git (500MB+). Run `python main.py` to build locally.
+data/
+*.duckdb
+
+# Raw output files
+straddle.csv
